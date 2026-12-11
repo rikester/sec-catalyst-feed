@@ -1,0 +1,9 @@
+{
+  "name": "sec-catalyst-feed",
+  "account_id": "f7cc374261c8662e99e9dfa3e138c7c2",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./site",
+    "html_handling": "auto-trailing-slash"
+  }
+}

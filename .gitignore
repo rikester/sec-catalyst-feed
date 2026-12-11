@@ -1,0 +1,14 @@
+# Python / uv
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Secrets
+.env
+
+# Runtime state & generated reports
+work/
+output/
